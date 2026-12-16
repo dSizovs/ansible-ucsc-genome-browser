@@ -9,3 +9,4 @@ ucsc_genome_browser_backup_enabled: false
 ucsc_genome_browser_assemblies: ["wuhCor1"]
 ucsc_genome_browser_assemblies_env: "OS=linux MACH=x86_64"
 ucsc_genome_browser_assemblies_update_enabled: true
+ucsc_genome_browser_setting_ONLYGENOMES: "1"
